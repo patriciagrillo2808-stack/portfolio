@@ -1,0 +1,1659 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Formulário de Empresa</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <form id="formulario">
+    <h2> RELATÓRIO DE INSPEÇÃO </h2>
+    <h3>Identificação</h3>
+    <label for="razao-social">Razão Social:</label>
+    <input type="text" id="razao-social" name="razao-social"><br><br>
+    <label for="nome-fantasia">Nome Fantasia:</label>
+    <input type="text" id="nome-fantasia" name="nome-fantasia"><br><br>
+    <label for="cpf-cnpj">CPF/CNPJ:</label>
+    <input type="text" id="cpf-cnpj" name="cpf-cnpj"><br><br>
+
+  
+
+    <label for="endereco">Endereço (Logradouro e número):</label>
+    <input type="text" id="endereco" name="endereco"><br><br>
+    <label for="bairro">Bairro:</label>
+    <input type="text" id="bairro" name="bairro"><br><br>
+    <label for="municipio">Município:</label>
+    <input type="text" id="municipio" name="municipio" value="INDAIATUBA/SP" readonly><br><br>
+    <label for="processo">Processo nº:</label>
+    <input type="text" id="processo" name="processo"><br><br>
+    <label for="atividades">Atividades:</label>
+
+    <label for=atividades > Atividades Desenvolvidas: </label>
+    <select id="atividades" name="atividades" multiple> <br><br>
+      <option value=" ">Descrição das Atividades</option>
+      <option value=5611-2/05>Bares e outros estabelecimentos especializados em servir bebidas, com entretenimento</option>
+      <option value=5611-2/04>Bares e outros estabelecimentos especializados em servir bebidas, sem entretenimento</option>
+      <option value=1061-9/01>Beneficiamento de arroz</option>
+      <option value=1081-3/01>Beneficiamento de café </option>
+      <option value=5620-1/03>Cantinas - serviços de alimentação privativos</option>
+      <option value=4637-1/02>Comércio atacadista de açúcar </option>
+      <option value=4635-4/01>Comércio atacadista de água mineral</option>
+      <option value=4634-6/02>Comércio atacadista de aves abatidas e derivados</option>
+      <option value=4633-8/02>Comércio atacadista de aves vivas e ovos</option>
+      <option value=4635-4/03>Comércio atacadista de bebidas com atividade de fracionamento e acondicionamento associada</option>
+      <option value=4635-4/99>Comércio atacadista de bebidas não especificadas anteriormente</option>
+      <option value=4623-1/05>Comércio atacadista de cacau</option>
+      <option value=4621-4/00>Comércio atacadista de café em grão</option>
+      <option value=4637-1/01>Comércio atacadista de café torrado, moído e solúvel</option>
+      <option value=4634-6/01>Comércio atacadista de carnes bovinas e suínas e derivados</option>
+      <option value=4634-6/99>Comércio atacadista de carnes e derivados de outros animais</option>
+      <option value=4632-0/01>Comércio atacadista de cereais e leguminosas beneficiados</option>
+      <option value=4632-0/03>Comércio atacadista de cereais e leguminosas beneficiados, farinhas, amidos e féculas, com atividade de fracionamento e acondicionamento associada</option>
+      <option value=4635-4/02>Comércio atacadista de cerveja, chope e refrigerante</option>
+      <option value=4637-1/07>Comércio atacadista de chocolates, confeitos, balas, bombons e semelhantes</option>
+      <option value=4686-9/02>Comércio atacadista de embalagens</option>
+      <option value=4632-0/02>Comércio atacadista de farinhas, amidos e féculas</option>
+      <option value=4633-8/01>Comércio atacadista de frutas, verduras, raízes, tubérculos, hortaliças e legumes frescos</option>
+      <option value=4631-1/00>Comércio atacadista de leite e laticínios</option>
+      <option value=4637-1/05>Comércio atacadista de massas alimentícias</option>
+      <option value=4691-5/00>Comércio atacadista de mercadorias em geral, com predominância de produtos alimentícios</option>
+      <option value=4637-1/03>Comércio atacadista de óleos e gorduras</option>
+      <option value=4637-1/04>Comércio atacadista de pães, bolos, biscoitos e similares</option>
+      <option value=4634-6/06>Comércio atacadista de pescados e frutos do mar</option>
+      <option value=4639-7/01>Comércio atacadista de produtos alimentícios em geral</option>
+      <option value=4639-7/02>Comércio atacadista de produtos alimentícios em geral, com atividade de fracionamento e acondicionamento associada</option>
+      <option value=4622-2/00>Comércio atacadista de soja</option>
+      <option value=4637-1/06>Comércio atacadista de sorvetes</option>
+      <option value=4637-1/99>Comércio atacadista especializado em outros produtos alimentícios não especificados anteriormente</option>
+      <option value=4722-9/01>Comércio varejista de carnes - açougues</option>
+      <option value=4721-1/03>Comércio varejista de laticínios e frios</option>
+      <option value=4611-3/01>Comércio varejista de mercadorias em geral, com predominância de produtos alimentícios - hipermercados</option>
+      <option value=4712-1/00>Comércio varejista de mercadorias em geral, com predominância de produtos alimentícios - minimercados, mercearia e armazéns</option>
+      <option value=4711-3/02>Comércio varejista de mercadorias em geral, com predominância de produtos alimentícios - supermercados</option>
+      <option value=8511-2/00>Educação infantil - creche</option>
+      <option value=1072-4/01>Fabricação de açúcar de cana refinado</option>
+      <option value=1072-4/02>Fabricação de açúcar de cereais (dextrose) e de beterraba</option>
+      <option value=4637-1/02>Fabricação de açúcar em bruto</option>
+      <option value=2093-2/00>Fabricação de aditivos de uso industrial</option>
+      <option value=1099-6/06>Fabricação de adoçantes naturais e artificiais</option>
+      <option value=1121-6/00>Fabricação de águas envasadas</option>
+      <option value=1099-6/07>Fabricação de alimentos dietéticos e complementos alimentares</option>
+      <option value=1096-1/00>Fabricação de alimentos e pratos prontos</option>
+      <option value=1065-1/01>Fabricação de amidos e féculas de vegetais</option>
+      <option value=1122-4/00>Fabricação de Bebidas Isotônicas</option>
+      <option value=1092-9/00>Fabricação de biscoitos e bolachas</option>
+      <option value=1733-8/00>Fabricação de chapas e de embalagens de papelão ondulado</option>
+      <option value=1031-7/00>Fabricação de conservas de frutas</option>
+      <option value=1032-5/99>Fabricação de conservas de legumes e outros vegetais, exceto palmito</option>
+      <option value=1032-5/01>Fabricação de conservas de palmito</option>
+      <option value=1732-0/00>Fabricação de embalagens de cartolina e papel-cartão</option>
+      <option value=1731-1/00>Fabricação de embalagens de papel</option>
+      <option value=2312-5/00>Fabricação de embalagens de vidro</option>
+      <option value=2591-8/00>Fabricação de embalagens metálicas</option>
+      <option value=1095-3/00>Fabricação de especiarias, molhos, temperos e condimentos</option>
+      <option value=1063-5/00>Fabricação de farinha de mandioca e derivados</option>
+      <option value=1064-3/00>Fabricação de farinha de milho e derivados, exceto óleos de milho</option>
+      <option value=1099-6/03>Fabricação de fermentos e leveduras</option>
+      <option value=1093-7/02>Fabricação de frutas cristalizadas, balas e semelhantes</option>
+      <option value=1099-6/04>Fabricação de gelo comum</option>
+      <option value=1043-1/00>Fabricação de margarina e outras gorduras vegetais e de óleos não comestíveis de animais</option>
+      <option value=1094-5/00>Fabricação de massas alimentícias</option>
+      <option value=1065-1/02>Fabricação de óleo de milho em bruto</option>
+      <option value=1065-1/03>Fabricação de óleo de milho refinado</option>
+      <option value=1041-4/00>Fabricação de óleos vegetais em bruto, exceto óleo de milho</option>
+      <option value=1042-2/00>Fabricação de óleos vegetais refinados, exceto óleo de milho</option>
+      <option value=1099-6/99>Fabricação de outros produtos alimentícios não especificados anteriormente</option>
+      <option value=1099-6/02>Fabricação de pós-alimentícios</option>
+      <option value=1082-1/00>Fabricação de produtos à base de café</option>
+      <option value=2349-4/99>Fabricação de produtos cerâmicos não refratários não especificados anteriormente</option>
+      <option value=2341-9/00>Fabricação de produtos cerâmicos refratários</option>
+      <option value=1091-1/02>Fabricação de produtos de padaria e confeitaria com predominância de produção própria</option>
+      <option value=1091-1/01>Fabricação de produtos de panificação industrial</option>
+      <option value=1093-7/01>Fabricação de produtos derivados do cacau e de chocolates</option>
+      <option value=1061-9/02>Fabricação de produtos do arroz</option>
+      <option value=1099-6/05>Fabricação de produtos para infusão (chá, mate, etc.)</option>
+      <option value=1053-8/00>Fabricação de sorvetes e outros gelados comestíveis</option>
+      <option value=5620-1/04>Fornecimento de alimentos preparados preponderantemente para consumo domiciliar</option>
+      <option value=5620-1/01>Fornecimento de alimentos preparados preponderantemente para empresas</option>
+      <option value=5611-2/03>Lanchonetes, casas de chá, de sucos e similares</option>
+      <option value=1062-7/00>Moagem de trigo e fabricação de derivados</option>
+      <option value=1069-4/00>Moagem e fabricação de produtos de origem vegetal não especificados anteriormente</option>
+      <option value=4721-1/02>Padaria e confeitaria com predominância de revenda</option>
+      <option value=4722-9/02>Peixaria</option>
+      <option value=0892-4/03>Refino e outros tratamentos do sal</option>
+      <option value=5611-2/01>Restaurantes e similares</option>
+      <option value=5612-1/00>Serviços ambulantes de alimentação</option>
+      <option value=5620-1/02>Serviços de alimentação para eventos e recepções - bufê</option>
+      <option value=4729-6/01>Tabacaria</option>
+      <option value=1081-3/02>Torrefação e moagem de café</option>
+      <option value=4930-2/02>Transporte Rodoviário de cargas - exceto produtos perigosos e mudanças, Intermunicipal, Interestadual e Internacional</option>
+      <option value=4930-2/01>Transporte Rodoviário de cargas - exceto produtos perigosos e mudanças, Municipal
+        produtos perigosos e mudanças, Municipal</option>
+    </select>
+
+    <button id="salvarAtividades" style="display :none;"> Salvar Atividades </button>
+    <div id="identificacaoAtividades"></div>
+
+   
+    <label for="objetivo">Objetivo:</label>
+    <select id="objetivo" name="objetivo">
+      <option value="null">  </option>
+      <option value="LicencaInicial">Licença Sanitária Inicial</option>
+      <option value="RenovacaodeLicenca">Renovação da Licença Sanitária</option>
+      <option value="AlteracaodeDados">Alteração de Dados</option>
+      <option value="AberturaCcmei">CCMEI</option>
+      <option value="ServicosAmbulantesDeAlimentacao">Serviços Ambulantes de Alimentação</option>
+      <option value="Feirante">Feirante</option>
+      <option value="Outro">Outro</option>
+    </select><br><br>
+
+   
+
+   <label for="periodo">Período:</label>
+<input type="date" id="periodo" name="periodo">
+<br><br>
+
+<button type="button" onclick="processarPeriodo()">Salvar Data</button>
+
+<div id="salvarData"></div>
+
+    <label for="contato">Contato:</label>
+    <input type="text" id="contato" name="contato"><br><br>
+
+    <!-- equipe fiscalizadora-->
+    <label for="equipe"> Equipe Fiscalizadora: </label>
+    <select id="equipe" name="equipe" multiple>
+      <option value="">Autoridade Fiscal</option>
+      <option value="00000">Patricia F. Grillo</option>
+      <option value="00001">Membro da equipe (exemplo)</option>
+    </select>
+    <button id="salvarEquipe" style="display :none;"> Salvar Equipe </button>
+    <div id="identificacaoEquipe"></div>
+
+  </form>
+ 
+
+  <h3> RELATO </h3><br><br>
+
+  <textarea id="relato" rows="5" cols="287"></textarea>
+
+  <h3> ÁREA DE VENDAS </h3><br><br>
+
+  <textarea id="areaVendas" rows="5" cols="287"></textarea>
+
+  <h3>HIGIENE E SAÚDE DOS FUNCIONÁRIOS, RESPONSABILIDADE TÉCNICA E CAPACITAÇÃO DE PESSOAL</h3>
+
+  <h3> Controle de Saúde dos Funcionários </h3>
+  <label for="saude-manipulador">A saúde do manipulador de alimentos foi comprovada por meio de atestados médicos:</label>
+  <select id="saude-manipulador" name="saude-manipulador">
+    <option value="null"> </option>
+    <option value="simSaude">Sim</option>
+    <option value="naoSaude">Não</option>
+    <option value="nao-se-aplicaSaude">Não se aplica</option>
+  </select><br><br>
+  <label for="pcmso">O estabelecimento apresentou Programa de Controle Médico de Saúde Ocupacional (PCMSO): e Programa de Gerenciamento de Risco (PGR)</label>
+  <select id="pcmso" name="pcmso">
+    <option value="null"> </option>
+    <option value="simPcmso">Sim</option>
+    <option value="naoPcmso">Não</option>
+    <option value="nao-se-aplicaPcmso">Não se aplica</option>
+  </select><br><br>
+
+  <h3>Higiene dos funcionários</h3>
+  
+
+  <label for="asseio">Os manipuladores tem asseio pessoal:</label>
+  <select id="asseio" name="asseio">
+    <option value="null"> </option>
+    <option value="simHigiene">Sim</option>
+    <option value="naoHigiene">Não</option>
+    <option value="nao-se-aplicaHigiene">Não se aplica</option>
+  </select>
+
+  <label for="uniformes">Se apresentam com uniformes compatíveis às atividades:</label>
+  <select id="uniformes" name="uniformes">
+    <option value="null"> </option>
+    <option value="simHigiene">Sim</option>
+    <option value="naoHigiene">Não</option>
+    <option value="nao-se-aplicaHigiene">Não se aplica</option>
+  </select>
+  <label for="troca">Uniformes são trocados diariamente e usados exclusivamente nas dependências internas do estabelecimento:</label>
+  <select id="troca" name="troca">
+    <option value="null"> </option>
+    <option value="simHigiene">Sim</option>
+    <option value="naoHigiene">Não</option>
+    <option value="nao-se-aplicaHigiene">Não se aplica</option>
+  </select>
+  <label for="supervisao">Os manipuladores de alimentos são supervisionados e capacitados periodicamente em higiene pessoal, em manipulação higiência dos alimentos e em doenças transmitidas por alimentos e essa capacitação é comprovada mediante documentação:</label>
+  <select id="supervisao" name="supervisao">
+    <option value="null"> </option>
+    <option value="simHigiene">Sim</option>
+    <option value="naoHigiene">Não</option>
+    <option value="nao-se-aplicaHigiene">Não se aplica</option>
+  </select>
+ 
+  <label for="touca">Os manipuladores usam cabelos presos e protegidos por redes, toucas ou outro acessório apropriado para este fim?:</label>
+  <select id="touca" name="touca">
+    <option value="null"> </option>
+    <option value="simAsseio">Sim</option>
+    <option value="naoAsseio">Não</option>
+    <option value="nao-se-aplicaAsseio">Não se aplica</option>
+  </select>
+
+  <label for="sapatos">Utilizam sapatos fechados, antiderrapantes, em boas condições de higiene e conservação; botas de borracha e luva nitrílica de cano longo para a limpeza e higienização do estabelecimento ou quando necessário?::</label>
+  <select id="sapatos" name="sapatos">
+    <option value="null"> </option>
+    <option value="simAsseio">Sim</option>
+    <option value="naoAsseio">Não</option>
+    <option value="nao-se-aplicaAsseio">Não se aplica</option>
+  </select>
+
+  <label for="unhas">As unhas estão curtas e sem esmalte ou base?</label>
+  <select id="unhas" name="unhas">
+    <option value="null"> </option>
+    <option value="simAsseio">Sim</option>
+    <option value="naoAsseio">Não</option>
+    <option value="nao-se-aplicaAsseio">Não se aplica</option>
+  </select>
+
+  <label for="adornos">Durante a manipulação, são retirados todos os objetos de adorno pessoal e a maquiagem?</label>
+  <select id="adornos" name="adornos">
+    <option value="null"> </option>
+    <option value="simAsseio">Sim</option>
+    <option value="naoAsseio">Não</option>
+    <option value="nao-se-aplicaAsseio">Não se aplica</option>
+  </select>
+
+  <label for="seguranca">A empresa dispõe, em local de fácil acesso, de equipamentos de proteção individual (EPI), limpos e em bom estado de conservação?</label>
+  <select id="seguranca" name="seguranca">
+    <option value="null"> </option>
+    <option value="simSeguranca">Sim</option>
+    <option value="naoSeguranca">Não</option>
+    <option value="nao-se-aplicaSeguranca">Não se aplica</option>
+  </select>
+
+  <label for="epi">Os responsáveis pelas câmeras frias ou que alternem entre os ambientes quente e frio, além das botas impermeáveis, também fazem uso de blusas, capa com capuz e luva </label>
+  <select id="epi" name="epi">
+    <option value="null"> </option>
+    <option value="simSeguranca">Sim</option>
+    <option value="naoSeguranca">Não</option>
+    <option value="nao-se-aplicaSeguranca">Não se aplica</option>
+  </select>
+
+  <label for="risco">As luvas descartáveis de borracha, latex ou plástico somente são utilizadas em processos que não envolvam cocção ou a operação de máquinas? </label>
+  <select id="risco" name="risco">
+    <option value="null"> </option>
+    <option value="simSeguranca">Sim</option>
+    <option value="naoSeguranca">Não</option>
+    <option value="nao-se-aplicaSeguranca">Não se aplica</option>
+  </select>
+
+  <label for="corte">No procedimento de corte e dessossa, são utilizadas luvas de malha de aço e nos procedimentos que envolvam calor, como cozinhemto em fornos são utilizadas luvas térmicas. </label>
+  <select id="corte" name="corte">
+    <option value="null"> </option>
+    <option value="simSeguranca">Sim</option>
+    <option value="naoSeguranca">Não</option>
+    <option value="nao-se-aplicaSeguranca">Não se aplica</option>
+  </select>
+
+  <label for="atos">Durante a manipulação são evitados atos que possam contaminar os alimentos?</label>
+  <select id="atos" name="atos">
+    <option value="null"> </option>
+    <option value="simAtos">Sim</option>
+    <option value="naoAtos">Não</option>
+    <option value="nao-se-aplicaAtos">Não se aplica</option>
+  </select>
+
+  <h3>Responsabilidade Técnica e Capacitação de Pessoal</h3>
+
+  <label for="responsavel">O responsável pelas atividades de manipulação está devidamente capacitado e é comprovadamente submetido a curso?</label>
+  <select id="responsavel" name="responsavel">
+    <option value="null"> </option>
+    <option value="simResponsavelProprietario">Sim - O Proprietário</option>
+<option value="simResponsavelFuncionario">Sim - O Funcionário</option>
+    <option value="naoResponsavel">Não</option>
+    <option value="nao-se-aplicaResponsavel">Não se aplica</option>
+  </select>
+
+  <label for="tecnico">Conta com um responsável técnico inscrito no órgão fiscalizador de sua profissão, cuja categoria profissional é competente e regulamentada para a área de alimentos?</label>
+  <select id="tecnico" name="tecnico">
+    <option value="null"> </option>
+    <option value="simTecnico">Sim</option>
+    <option value="naoTecnico">Não</option>
+    <option value="nao-se-aplicaTecnico">Não se aplica</option>
+  </select>
+
+  <label for="responsabilidade">A responsabilidade pela elaboração, implantação e manutenção de Boas Práticas, conta com funcionário capacitado , que trabalha efetivamente no local e possui comprovação de curso de Boas Práticas,estando a cargo do ?</label>
+  <select id="responsabilidade" name="responsabilidade">
+    <option value="null"> </option>
+    <option value="simResponsabilidadeProprietario">Proprietário</option>
+    <option value="simResponsabilidadeAssessoria">Assessoria de Nutrição</option>
+    <option value="naoResponsabilidade">Não</option>
+    <option value="nao-se-aplicaResponsabilidade">Não se aplica</option>
+  </select>
+
+  <label for="programa">O estabelecimento de comércio ou serviço de alimentos possui programa de capacitação de pessoal em Boas Práticas, mantendo em arquivo o registro nominal da participação dos funcionários que é realizada na admissão de novos funcionários ou sempre que necessário?</label>
+  <select id="programa" name="programa">
+    <option value="null"> </option>
+    <option value="simPrograma">Sim</option>
+    <option value="naoPrograma">Não</option>
+    <option value="nao-se-aplicaPrograma">Não se aplica</option>
+  </select>
+
+  <h3> QUALIDADE SANITÁRIA DA MANIPULAÇÃO DE ALIMENTOS </h3>
+  <h3> RECEPÇÃO E CONTROLE DE MERCADORIAS </h3>
+  <h3> Matérias-Primas, Ingredientes e embalagens </h3>
+  
+  <label for="controle">A recepção das mercadorias ocorre em área exclusiva para este fim, protegidas de chuva, sol, poeira e livre de materiais ou equipamentos inservíveis e são adotadas medidas para evitar que os insumos recebidos contaminem o alimento preparado?</label>
+  <select id="controle" name="controle">
+    <option value="null"> </option>
+    <option value="simControle">Sim</option>
+    <option value="naoControle">Não</option>
+    <option value="nao-se-aplicaControle">Não se aplica</option>
+  </select>
+
+  <label for="embalagem">As embalagens de matérias-primas, ingredientes, alimentos industrializados ou prontos para consumo se apresentam limpas e íntegras. e os dizeres de rotulagem são conferidos no ato do recebimento, além das avaliações quantitativas, qualitativas e sensoriais dos produtos de acordo com os padrões de identidade qualidade definidos?</label>
+  <select id="embalagem" name="embalagem">
+    <option value="null"> </option>
+    <option value="simEmbalagem">Sim</option>
+    <option value="naoEmbalagem">Não</option>
+    <option value="nao-se-aplicaEmbalagem">Não se aplica</option>
+  </select>
+
+  <label for="registro">São registradas em planilha própria a temperatura dos produtos alimentícios que necessitam de condições especiais de conservação no momento do recebimento e também no armazenamento?</label>
+  <select id="registro" name="registro">
+    <option value="null"> </option>
+    <option value="simRegistro">Sim</option>
+    <option value="naoRegistro">Não</option>
+    <option value="nao-se-aplicaRegistro">Não se aplica</option>
+  </select>
+
+  <label for="lotes">Os lotes das matérias-primas, dos ingredientes ou das embalagens reprovados ou com prazos de validade vencidos são imediatamente devolvidos ao fornecedor e, na impossibilidade, são devidamente identificados e armazenados separadamente determinando a destinação final dos mesmos?</label>
+  <select id="lotes" name="lotes">
+    <option value="null"> </option>
+    <option value="simLotes">Sim</option>
+    <option value="naoLotes">Não</option>
+    <option value="nao-se-aplicaLotes">Não se aplica</option>
+  </select>
+
+  <label for="entregadores">Os entregadores de matérias-primas, ingredientes, embalagens, alimentos industrializados ou prontos para consumo, assim como seus veículos de transporte se apresentam em condições de higiene. ?</label>
+  <select id="entregadores" name="entregadores">
+    <option value="null"> </option>
+    <option value="simEntregadores">Sim</option>
+    <option value="naoEntregadores">Não</option>
+    <option value="nao-se-aplicaEntregadores">Não se aplica</option>
+  </select>
+
+  <h3> Armazenamento de Produtos </h3>
+
+  
+
+  <label for="armazenamento">As matérias-primas, os ingredientes e as embalagens são armazenados em local limpo e organizado, ventilado, sem receber luz solar direta, livre de entulho ou material tóxico, e de acordo com as características intrínsecas do alimento e as recomendações do produtor de forma a garantir proteção contra contaminantes. ?</label>
+  <select id="armazenamento" name="armazenamento">
+    <option value="null"> </option>
+    <option value="simArmazenamento">Sim</option>
+    <option value="naoArmazenamento">Não</option>
+    <option value="nao-se-aplicaArmazenamento">Não se aplica</option>
+  </select>
+
+  <label for="separadamente">São armazenados separadamente os alimentos, os materiais de limpeza, embalagens e descartáveis ?</label>
+  <select id="separadamente" name="separadamente">
+    <option value="null"> </option>
+    <option value="simArmazenamento">Sim</option>
+    <option value="naoArmazenamento">Não</option>
+    <option value="nao-se-aplicaArmazenamento">Não se aplica</option>
+  </select>
+
+  <label for="adequadamente">Estão adequadamente acondicionados e identificados, sendo que sua utilização respeita o prazo de validade ?</label>
+  <select id="adequadamente" name="adequadamente">
+    <option value="null"> </option>
+    <option value="simArmazenamento">Sim</option>
+    <option value="naoArmazenamento">Não</option>
+    <option value="nao-se-aplicaArmazenamento">Não se aplica</option>
+  </select>
+
+  <label for="paletes">Os alimentos, matérias primas, os ingredientes e as embalagens ou recipientes com alimentos, estão armazenados sobre paletes, prateleiras e ou estrados, e estes mantêm a distância necessária do forro, das paredes e do piso, para garantir adequada ventilação, limpeza e quando for o caso, a desinfecção do local ou a circulação de pessoas. Os paletes, prateleiras e ou estrados são de material liso, resistente, impermeável e lavável. ?</label>
+
+  <select id="paletes" name="paletes">
+    <option value="null"> </option>
+    <option value="simArmazenamento">Sim</option>
+    <option value="naoArmazenamento">Não</option>
+    <option value="nao-se-aplicaArmazenamento">Não se aplica</option>
+  </select>
+
+  <label for="recipientes">Matérias primas e ingredientes que sofreram fracionamento ou foram transferidos de suas embalagens originais, são manipulados com utensílio exclusivo e acondicionados em recipientes adequados, identificados com o rótulo original, ou através de etiquetas. ?</label>
+
+  <select id="recipientes" name="recipientes">
+    <option value="null"> </option>
+    <option value="simArmazenamento">Sim</option>
+    <option value="naoArmazenamento">Não</option>
+    <option value="nao-se-aplicaArmazenamento">Não se aplica</option>
+  </select>
+
+  <label for="recipientes">Alimentos preparados crus, manipulados, parcialmente cozidos, ou prontos para o consumo, são armazenados sob refrigeração, em volumes que permitem seu adequado resfriamento, protegidos e identificados com, no mínimo, as seguintes informações: designação, data de preparo e prazo de validade. ?</label>
+  <select id="resfriamento" name="resfriamento">
+    <option value="null"> </option>
+    <option value="simArmazenamento">Sim</option>
+    <option value="naoArmazenamento">Não</option>
+    <option value="nao-se-aplicaArmazenamento">Não se aplica</option>
+  </select>
+  <h3> Equipamentos de refrigeração e freezer</h3>
+
+  <label for="refrigeracao">Os equipamentos de refrigeração e freezers se apresentam em bom estado de conservação e higiene e adequados quanto ao volume de produto armazenado ?</label>
+  <select id="refrigeracao" name="refrigeracao">
+    <option value="null"> </option>
+    <option value="simRefrigeracao">Sim</option>
+    <option value="naoRefrigeracao">Não</option>
+    <option value="nao-se-aplicaRefrigeracao">Não se aplica</option>
+  </select>
+
+  <label for="recomendacao">As temperaturas de armazenamento de produtos sob congelamento e sob refrigeração obedecem às recomendações dos fabricantes indicadas nos rótulos e na ausência destas informações e para alimentos preparados no estabelecimento são usadas as recomendações em legislação. ?</label>
+  <select id="recomendacao" name="recomendacao">
+    <option value="null"> </option>
+    <option value="simRecomendacao">Sim</option>
+    <option value="naoRecomendacao">Não</option>
+    <option value="nao-se-aplicaRecomendacao">Não se aplica</option>
+  </select>
+
+  <h4> Câmaras Frias</h4>
+
+  <label for="camaras">Os equipamentos, prateleiras e estrados são revestidos de material lavável, impermeável e estavam em bom estado de conservação e higiene. Possui termômetros externos para medir a temperatura e dispositivos de segurança para abertura interna ?</label>
+  <select id="camaras" name="camaras">
+    <option value="null"> </option>
+    <option value="simCamaras">Sim</option>
+    <option value="naoCamaras">Não</option>
+    <option value="nao-se-aplicaCamaras">Não se aplica</option>
+  </select>
+
+  <label for="isentos">Os equipamentos estão isentos de grelhas e ralos ?</label>
+  <select id="isentos" name="isentos">
+    <option value="null"> </option>
+    <option value="simIsentos">Sim</option>
+    <option value="naoIsentos">Não</option>
+    <option value="nao-se-aplicaIsentos">Não se aplica</option>
+  </select>
+
+  <label for="armazenados">Os produtos estavam adequadamente organizados, armazenados e protegidos sobre as prateleiras e paletes, devidamente identificados e estocados sem contato com os condensadores ?</label>
+  <select id="armazenados" name="armazenados">
+    <option value="null"> </option>
+    <option value="simArmazenados">Sim</option>
+    <option value="naoArmazenados">Não</option>
+    <option value="nao-se-aplicaArmazenados">Não se aplica</option>
+  </select>
+
+  <h4> Ilhas, Balcões e Prateleiras de Vendas </h4>
+
+  <label for="balcoes">Os equipamentos de refrigeração/congelamento (ilhas e balcões expositores) estão regulados de acordo com as necessidades e tipos de alimentos armazenados, e a recomendação do fabricante, mantendo sempre a temperatura para o que alimento que exige menor temperatura para sua conservação.As embalagens dos alimentos se apresentam íntegras, de identificação visível e com os dados necessários para garantir a rastreabilidade e a validade dos produtos?</label>
+
+  <select id="balcoes" name="balcoes">
+    <option value="null"> </option>
+    <option value="simBalcoes">Sim</option>
+    <option value="naoBalcoes">Não</option>
+    <option value="nao-se-aplicaBalcoes">Não se aplica</option>
+  </select>
+
+  <label for="expositores">As ilhas, balcões e prateleiras expositoras estavam devidamente higienizadas no momento da vistoria e todos os equipamentos, móveis e utensílios desta área encontravam-se em bom estado de conservação e higiene?
+  </label>
+  <select id="expositores" name="expositores">
+    <option value="null"> </option>
+    <option value="simExpositores">Sim</option>
+    <option value="naoExpositores">Não</option>
+    <option value="nao-se-aplicaExpositores">Não se aplica</option>
+  </select>
+
+  <h3> MANIPULAÇÃO DE ALIMENTOS </h3>
+  <h3> Áreas de Manipulação </h3>
+
+  <label for="embalagemManipulacao">As embalagens dos ingredientes utilizados nas preparações são adequadamente fechadas após o uso, e armazenadas de acordo com as recomendações do fabricante?
+  </label>
+  <select id="embalagemManipulacao" name="embalagemManipulacao">
+    <option value="null"> </option>
+    <option value="simEmbalagemManipulacao">Sim</option>
+    <option value="naoEmbalagemManipulacao">Não</option>
+    <option value="nao-se-aplicaEmbalagemManipulacao">Não se aplica</option>
+  </select>
+
+  <label for="panos">São utilizados panos descartáveis para secagem das mãos e utensílios em substituição aos convencionais ou panos de prato?
+  </label>
+  <select id="panos" name="panos">
+    <option value="null"> </option>
+    <option value="simPanos">Sim</option>
+    <option value="naoPanos">Não</option>
+    <option value="nao-se-aplicaPanos">Não se aplica</option>
+  </select>
+
+  <label for="abrasivos">Na limpeza de equipamentos e utensílios são utilizados materiais que não deixam resíduos, não sendo utilizadas escovas de metal, lã de aço ou outros materiais abrasivos?
+  </label>
+  <select id="abrasivos" name="abrasivos">
+    <option value="null"> </option>
+    <option value="simAbrasivos">Sim</option>
+    <option value="naoAbrasivos">Não</option>
+    <option value="nao-se-aplicaAbrasivos">Não se aplica</option>
+  </select>
+
+  <label for="lixeira">Possui lixeiras com tampa e de acionamento por pedal em pontos estratégicos dentro de cada área de manipulação?
+  </label>
+  <select id="lixeira" name="lixeira">
+    <option value="null"> </option>
+    <option value="simLixeira">Sim</option>
+    <option value="naoLixeira">Não</option>
+    <option value="nao-se-aplicaLixeira">Não se aplica</option>
+  </select>
+
+  <label for="planilhas">As temperaturas são controladas através de planilhas?
+  </label>
+  <select id="planilhas" name="planilhas">
+    <option value="null"> </option>
+    <option value="simPlanilhas">Sim</option>
+    <option value="naoPlanilhas">Não</option>
+    <option value="nao-se-aplicaPlanilhas">Não se aplica</option>
+  </select>
+
+  <label for="lavatorios">Existem lavatórios exclusivos para a higiene das mãos nas áreas de manipulação, em posições estratégicas em relação ao fluxo de preparo dos alimentos e em número suficiente de modo a atender toda a área de preparação?
+  </label>
+  <select id="lavatorios" name="lavatorios">
+    <option value="null"> </option>
+    <option value="simLavatorios">Sim</option>
+    <option value="naoLavatorios">Não</option>
+    <option value="nao-se-aplicaLavatorios">Não se aplica</option>
+  </select>
+
+  <label for="sabonete">Os lavatórios possuem sabonete líquido inodoro antiséptico?
+  </label>
+  <select id="sabonete" name="sabonete">
+    <option value="null"> </option>
+    <option value="simLavatorios">Sim</option>
+    <option value="naoLavatorios">Não</option>
+    <option value="nao-se-aplicaLavatorios">Não se aplica</option>
+  </select>
+
+  <label for="papel">Os lavatórios possuem toalhas de papel não reciclado?
+  </label>
+  <select id="papel" name="papel">
+    <option value="null"> </option>
+    <option value="simLavatorios">Sim</option>
+    <option value="naoLavatorios">Não</option>
+    <option value="nao-se-aplicaLavatorios">Não se aplica</option>
+  </select>
+
+  <label for="coletor">Os lavatórios possuem coletor de papel acionado sem contato manual?
+  </label>
+  <select id="coletor" name="coletor">
+    <option value="null"> </option>
+    <option value="simLavatorios">Sim</option>
+    <option value="naoLavatorios">Não</option>
+    <option value="nao-se-aplicaLavatorios">Não se aplica</option>
+  </select>
+
+  <label for="superficies">As superfícies que entram em contato com os alimentos são adequadas?
+  </label>
+  <select id="superficies" name="superficies">
+    <option value="null"> </option>
+    <option value="simSuperficies">Sim</option>
+    <option value="naoSuperficies">Não</option>
+    <option value="nao-se-aplicaSuperficies">Não se aplica</option>
+  </select>
+
+  <h3> Pré Preparo de Alimentos </h3>
+
+  <label for="prepreparo">Os produtos que adentram a área de pré-preparo estão em suas embalagens originais e limpas e é evitado o contato entre alimentos crus, semipreparados e prontos para o consumo?
+  </label>
+  <select id="prepreparo" name="prepreparo">
+    <option value="null"> </option>
+    <option value="simPrepreparo">Sim</option>
+    <option value="naoPrepreparo">Não</option>
+    <option value="nao-se-aplicaPrepreparo">Não se aplica</option>
+  </select>
+
+  <label for="descongelamento">O descongelamento de alimentos é efetuado segundo a recomendação do fabricante, não sendo realizado em temperatura ambiente?
+  </label>
+  <select id="descongelamento" name="descongelamento">
+    <option value="null"> </option>
+    <option value="simRecomendacaoFabricante">Sim</option>
+    <option value="naoRecomendacaoFabricante">Não</option>
+    <option value="nao-se-aplicaRecomendacaoFabricante">Não se aplica</option>
+  </select>
+
+  <label for="dessalgar"> Para dessalgar carnes e pescados são seguidas as recomendações do fabricante?
+  </label>
+  <select id="dessalgar" name="dessalgar">
+    <option value="null"> </option>
+    <option value="simRecomendacaoFabricanteDessalgar">Sim</option>
+    <option value="naoRecomendacaoFabricanteDessalgar">Não</option>
+    <option value="nao-se-aplicaRecomendacaoFabricanteDessalgar">Não se aplica</option>
+  </select>
+
+  <label for="frutas ">As frutas, legumes e as verduras utilizadas em recheios/coberturas e ou prontos para o consumo são lavados e desinfetados com produtos registrados no Ministério da Saúde e os procedimentos para a lavagem e a desinfecção são adequados e sua manipulação é realizada com as mãos higienizadas ou com o uso de utensílios?
+  </label>
+  <select id="frutas" name="frutas">
+    <option value="null"> </option>
+    <option value="simFrutas">Sim</option>
+    <option value="naoFrutas">Não</option>
+    <option value="nao-se-aplicaFrutas">Não se aplica</option>
+  </select>
+
+  <h3>Preparo de Alimentos </h3>
+
+  <label for="ingredientes"> As matérias-primas, os ingredientes e as embalagens utilizados para preparação do alimento estão em condições higiênico-sanitárias adequadas e em conformidade com a legislação específica, incluindo a adequada limpeza das embalagens primárias das matérias-primas e dos ingredientes, minimizando o risco de contaminação?
+  </label>
+  <select id="ingredientes" name="ingredientes">
+    <option value="null"> </option>
+    <option value="simIngredientes">Sim</option>
+    <option value="naoIngredientes">Não</option>
+    <option value="nao-se-aplicaIngredientes">Não se aplica</option>
+  </select>
+
+  <label for="cruzada">Durante a preparação dos alimentos, são adotadas medidas a fim de minimizar o risco de contaminação cruzada. É evitado o contato direto ou indireto entre alimentos crus, semipreparados e prontos para o consumo. ?
+  </label>
+  <select id="cruzada" name="cruzada">
+    <option value="null"> </option>
+    <option value="simCruzada">Sim</option>
+    <option value="naoCruzada">Não</option>
+    <option value="nao-se-aplicaCruzada">Não se aplica</option>
+  </select>
+
+  <label for="quantitativo">O quantitativo de funcionários, equipamentos, móveis e ou utensílios disponíveis são compatíveis com volume, diversidade e complexidade das preparações alimentícias ?
+  </label>
+  <select id="quantitativo" name="quantitativo">
+    <option value="null"> </option>
+    <option value="simQuantitativo">Sim</option>
+    <option value="naoQuantitativo">Não</option>
+    <option value="nao-se-aplicaQuantitativo">Não se aplica</option>
+  </select>
+
+  <label for="pereciveis">As matérias-primas e os ingredientes caracterizados como produtos perecíveis são expostos à temperatura ambiente somente pelo tempo mínimo necessário para a preparação do alimento, a fim de não comprometer a qualidade higiênico-sanitária do alimento preparado ?
+  </label>
+  <select id="pereciveis" name="pereciveis">
+    <option value="null"> </option>
+    <option value="simPereciveis">Sim</option>
+    <option value="naoPereciveis">Não</option>
+    <option value="nao-se-aplicaPereciveis">Não se aplica</option>
+  </select>
+
+  <label for="totalidade">Quando as matérias-primas, ingredientes não são utilizados em sua totalidade e os alimentos preparados são armazenados sob refrigeração ou congelamento, são adequadamente acondicionados e identificados com, no mínimo, as informações de designação do produto, data de fracionamento e prazo de validade após a abertura ou retirada da embalagem original ?
+  </label>
+  <select id="totalidade" name="totalidade">
+    <option value="null"> </option>
+    <option value="simTotalidade">Sim</option>
+    <option value="naoTotalidade">Não</option>
+    <option value="nao-se-aplicaTotalidade">Não se aplica</option>
+  </select>
+
+  <label for="termico">O tratamento térmico garante que todas as partes do alimento atinjam a temperatura adequada conforme legislação ou as combinações de tempo e temperatura desde que sejam suficientes para assegurar a qualidade higiênico-sanitária dos alimentos ?
+  </label>
+  <select id="termico" name="termico">
+    <option value="null"> </option>
+    <option value="simTermico">Sim</option>
+    <option value="naoTermico">Não</option>
+    <option value="nao-se-aplicaTermico">Não se aplica</option>
+  </select>
+
+  <label for="fritura">Para os alimentos submetidos à fritura, além dos controles estabelecidos para um tratamento térmico, há medidas que garantem que o óleo e a gordura utilizados não constituem fonte de contaminação química do alimento preparado, não ultrapassando a temperatura especificada em legislação e sendo substituídos imediatamente sempre que são visualizadas alterações evidentes das características físico-químicas ou sensoriais, tais como aroma e sabor, e formação intensa de espuma e fumaça ?
+  </label>
+  <select id="fritura" name="fritura">
+    <option value="null"> </option>
+    <option value="simFritura">Sim</option>
+    <option value="naoFritura">Não</option>
+    <option value="nao-se-aplicaFritura">Não se aplica</option>
+  </select>
+
+  <label for="oleo">O estabelecimento descarta o óleo corretamente e os resíduos de óleos de fritura e inservíveis são coletados por empresas especializadas na reciclagem e na fabricação de biodiesel, sabões e tintas?
+  </label>
+  <select id="oleo" name="oleo">
+    <option value="null"> </option>
+    <option value="simOleo">Sim</option>
+    <option value="naoOleo">Não</option>
+    <option value="nao-se-aplicaOleo">Não se aplica</option>
+  </select>
+
+  <label for="congelados">Os alimentos congelados, antes do tratamento térmico, sofrem descongelamento, sob refrigeração, conduzido de forma a evitar que as áreas superficiais dos alimentos mantenham condições favoráveis à multiplicação microbiana e a fim de garantir a adequada penetração do calor e quando os alimentos não são utilizados imediatamente não são recongelados? Excetuam-se os casos em que o fabricante do alimento recomenda que o mesmo seja submetido ao tratamento térmico ainda congelado, sendo seguidas as orientações constantes da rotulagem?
+
+  </label>
+  <select id="congelados" name="congelados">
+    <option value="null"> </option>
+    <option value="simCongelados">Sim</option>
+    <option value="naoCongelados">Não</option>
+    <option value="nao-se-aplicaCongelados">Não se aplica</option>
+  </select>
+
+  <label for="coccao">Após serem submetidos à cocção, os alimentos preparados são mantidos em condições adequadas de tempo e de temperatura e para sua conservação sob refrigeração ou congelamento são previamente submetidos ao processo adequado de resfriamento, minimizando o risco de contaminação cruzada e a multiplicação microbiana?
+  </label>
+  <select id="coccao" name="coccao">
+    <option value="null"> </option>
+    <option value="simCoccao">Sim</option>
+    <option value="naoCoccao">Não</option>
+    <option value="nao-se-aplicaCoccao">Não se aplica</option>
+  </select>
+
+  <label for="preparado">O alimento preparado e armazenado sob refrigeração ou congelamento está identificado com as informações de designação, data de preparo e prazo de validade?
+  </label>
+  <select id="preparado" name="preparado">
+    <option value="null"> </option>
+    <option value="simPreparado">Sim</option>
+    <option value="naoPreparado">Não</option>
+    <option value="nao-se-aplicaPreparado">Não se aplica</option>
+  </select>
+
+  <label for="temperaturas">As temperaturas de armazenamento e dos alimentos preparados são regularmente monitoradas e registradas mantendo o controle e a garantia da qualidade dos alimentos?
+  </label>
+  <select id="temperaturas" name="temperaturas">
+    <option value="null"> </option>
+    <option value="simPreparado">Sim</option>
+    <option value="naoPreparado">Não</option>
+    <option value="nao-se-aplicaPreparado">Não se aplica</option>
+  </select>
+
+  <h3>Distribuição de alimentos preparados </h3>
+
+  <label for="exposicao">As áreas de exposição do alimento preparado e de consumação, incluindo o refeitório, são mantidas organizadas e em adequadas condições higiênico-sanitárias?
+  </label>
+  <select id="exposicao" name="exposicao">
+    <option value="null"> </option>
+    <option value="simExposicao">Sim</option>
+    <option value="naoExposicao">Não</option>
+    <option value="nao-se-aplicaExposicao">Não se aplica</option>
+  </select>
+
+  <label for="equipamentos">Os equipamentos necessários à exposição ou distribuição estão sob temperatura regularmente controladas, aferida durante o tempo de distribuição e são devidamente dimensionados, estando em bom estado de higiene, conservação e funcionamento?
+  </label>
+  <select id="equipamentos" name="equipamentos">
+    <option value="null"> </option>
+    <option value="simExposicao">Sim</option>
+    <option value="naoExposicao">Não</option>
+    <option value="nao-se-aplicaExposicao">Não se aplica</option>
+  </select>
+
+  <label for="protecao">O equipamento de exposição do alimento preparado na área de consumação dispõe de barreiras de proteção que previnem a contaminação do mesmo em decorrência da proximidade ou da ação do consumidor e de outras fontes tais como poeiras, insetos e outras pragas urbanas, e contra contaminantes oriundos dos consumidores, tais como gotículas de saliva e fios de cabelo, e também, distantes de saneantes, produtos de higiene e demais produtos tóxicos?
+  </label>
+  <select id="protecao" name="protecao">
+    <option value="null"> </option>
+    <option value="simExposicao">Sim</option>
+    <option value="naoExposicao">Não</option>
+    <option value="nao-se-aplicaExposicao">Não se aplica</option>
+  </select>
+
+  <label for="talheres ">Os utensílios utilizados na consumação do alimento, tais como pratos, copos, talheres, são devidamente higienizados, sendo armazenados em local protegido?
+  </label>
+  <select id="talheres" name="talheres">
+    <option value="null"> </option>
+    <option value="simTalheres">Sim</option>
+    <option value="naoTalheres">Não</option>
+    <option value="nao-se-aplicaTalheres">Não se aplica</option>
+  </select>
+
+  <label for="contaminacao ">Os ornamentos e plantas localizados na área de consumação ou refeitório estão adequados, não constituindo fonte de contaminação para os alimentos preparados e estão em local distinto da área entre o fluxo de ar e os alimentos, e nem sobre os balcões de distribuição. Os Ventiladores e o ar condicionado também estão em área que não incidem diretamente sobre os ornamentos e os alimentos?
+  </label>
+  <select id="contaminacao" name="contaminacao">
+    <option value="null"> </option>
+    <option value="simContaminacao">Sim</option>
+    <option value="naoContaminacao">Não</option>
+    <option value="nao-se-aplicaContaminacao">Não se aplica</option>
+  </select>
+
+  <label for="recebimento">A área do serviço de alimentação onde se realiza a atividade de recebimento de dinheiro, cartões e outros meios utilizados para o pagamento de despesas é reservada e os funcionários responsáveis por essa atividade não manipulam alimentos ?
+  </label>
+  <select id="recebimento" name="recebimento">
+    <option value="null"> </option>
+    <option value="simRecebimento">Sim</option>
+    <option value="naoRecebimento">Não</option>
+    <option value="nao-se-aplicaRecebimento">Não se aplica</option>
+  </select>
+
+  <h3>Guarda de Amostras em Cozinhas Industriais e Serviços de Alimentação </h3>
+
+  <label for="amostras">Para auxiliar a esclarecer a ocorrência de doença transmitida por alimento são guardadas amostras de pratos prontos elaborados, que oferecem refeições prontas para alimentação coletiva, tais como cozinhas industriais de empresas, restaurantes comerciais por quilo, bufê, cozinhas e restaurantes de escolas, creches, asilos, presídios e hospitais. Os alimentos são colhidos na segunda hora do tempo de distribuição, utilizando-se os mesmos utensílios empregados na distribuição, e de acordo os métodos de colheita preconizados em legislação, ficando armazenados sob refrigeração alimentos distribuídos frios e líquidos à no máximo 4 graus Celsius e alimentos distribuídos quentes sob congelamento a 18 graus negativos por 72 horas ?
+  </label>
+  <select id="amostras" name="amostras">
+    <option value="null"> </option>
+    <option value="simAmostras">Sim</option>
+    <option value="naoAmostras">Não</option>
+    <option value="nao-se-aplicaAmostras">Não se aplica</option>
+  </select>
+
+  <h3>TRANSPORTE DE ALIMENTOS</h3>
+  <h3>Armazenamento de Transporte do alimento preparado</h3>
+
+  <label for="preparados">Os alimentos preparados mantidos na área de armazenamento ou aguardando o transporte estão identificados com a designação do produto, data de preparo e o prazo de validade e protegidos contra contaminantes?
+  </label>
+  <select id="preparados" name="preparados">
+    <option value="null"> </option>
+    <option value="simPreparados">Sim</option>
+    <option value="naoPreparados">Não</option>
+    <option value="nao-se-aplicaPreparados">Não se aplica</option>
+  </select>
+
+  <label for="preparados2">Durante o transporte de alimentos preparados ou industrializados crus, ou semiprocessados, ou prontos para o consumo, quando apresentados em volumes a serem fracionados, os produtos apresentam rótulo com as informações: nome do produto, nome da empresa produtora com seu endereço completo e CNPJ, prazo de validade e instruções sobre sua conservação?
+  </label>
+  <select id="preparados2" name="preparados2">
+    <option value="null"> </option>
+    <option value="simPreparados2">Sim</option>
+    <option value="naoPreparados2">Não</option>
+    <option value="nao-se-aplicaPreparados2">Não se aplica</option>
+  </select>
+
+  <label for="patogenicos">O armazenamento e o transporte do alimento preparado, da distribuição até a entrega ao consumo, ocorre em condições de tempo e temperatura que não comprometem sua qualidade higiênico-sanitária e impedem a contaminação e o desenvolvimento de microrganismos patogênicos ao homem?
+  </label>
+
+  <select id="patogenicos" name="patogenicos">
+    <option value="null"> </option>
+    <option value="simPatogenicos">Sim</option>
+    <option value="naoPatogenicos">Não</option>
+    <option value="nao-se-aplicaPatogenicos">Não se aplica</option>
+  </select>
+
+  <label for="perecivel">Alimentos perecíveis , que devem ser conservados sob-refrigeração ou congelamento, são transportados em compartimentos de carga fechados com a temperatura controlada por um termômetro fixo, calibrado e de fácil leitura. Ao ser carregado, o compartimento de carga deve está pré-condicionado com a temperatura do produto alimentício que exige a menor temperatura de conservação?
+  </label>
+
+  <select id="perecivel" name="perecivel">
+    <option value="null"> </option>
+    <option value="simPerecivel">Sim</option>
+    <option value="naoPerecivel">Não</option>
+    <option value="nao-se-aplicaPerecivel">Não se aplica</option>
+  </select>
+
+  <label for="cabine">Ingredientes e matérias-primas alimentícias, embalagens para alimentos, alimentos preparados ou industrializados, prontos ou não para o consumo, não são transportados em contato direto com o piso do compartimento de carga, quando suas naturezas ou suas embalagens assim exigirem. Para evitar danos ou contaminação, eles estão separados e protegidos sobre prateleiras, estrados ou paletes e estes, assim como todos os materiais usados para separar e proteger a carga, não constitui fonte de contaminação aos produtos transportados, e são higienizados da mesma forma que o compartimento de carga?
+  </label>
+
+  <select id="cabine" name="cabine">
+    <option value="null"> </option>
+    <option value="simCabine">Sim</option>
+    <option value="naoCabine">Não</option>
+    <option value="nao-se-aplicaCabine">Não se aplica</option>
+  </select>
+
+  <label for="transporte">Os meios de transporte do alimento preparado são higienizados, sendo adotadas medidas a fim de garantir a ausência de vetores e pragas urbanas. Os veículos são dotados de cobertura para proteção da carga, não transportando outras cargas que comprometam a qualidade higiênico-sanitária do alimento preparado?
+  </label>
+
+  <select id="transporte" name="transporte">
+    <option value="null"> </option>
+    <option value="simTransporte">Sim</option>
+    <option value="naoTransporte">Não</option>
+    <option value="nao-se-aplicaTrasnporte">Não se aplica</option>
+  </select>
+
+  <label for="veiculos">Os veículos transportadores de ingredientes e matérias-primas alimentícias, embalagens para alimentos, alimentos preparados ou industrializados, prontos ou não para o consumo, possuem a cabine do condutor isolada de um compartimento de carga fechado. Se apresentam em bom estado de conservação, livres de produtos, substâncias, animais, pessoas e objetos estranhos à atividade de transporte de alimentos, higienizados e com a temperatura do compartimento de carga em conformidade com as cargas transportadas?
+  </label>
+
+  <select id="veiculos" name="veiculos">
+    <option value="null"> </option>
+    <option value="simVeiculos">Sim</option>
+    <option value="naoVeiculos">Não</option>
+    <option value="nao-se-aplicaVeiculos">Não se aplica</option>
+  </select>
+
+  <label for="relacaoVeiculos">O serviço de alimentação ou estabelecimento, apresentou a relação individualizada de cada veículo transportador e suas características técnicas como tipo de compartimento de carga que é de material liso, impermeável, atóxico e resistente aos procedimentos de higienização e o tipo de controle térmico existente no compartimento?</label>
+  <select id="relacaoVeiculos" name="relacaoVeiculos">
+    <option value="null"> </option>
+    <option value="simRelacaoVeiculos">Sim</option>
+    <option value="naoRelacaoVeiculos">Não</option>
+    <option value="nao-se-aplicaRelacaoVeiculos">Não se aplica</option>
+  </select>
+
+  <h3> Dados dos Veículos </h3><br><br>
+
+  <textarea id="dadosVeiculos" name="dadosVeiculos" rows="5" cols="287"></textarea>
+
+  <h3>HIGIENIZAÇÃO DAS INSTALAÇÕES E DO AMBIENTE, EQUIPAMENTOS, MÓVEIS E UTENSÍLIOS</h3>
+
+  <label for="higienizacaoInstalacoes">As instalações, os equipamentos, os móveis e os utensílios são mantidos em condições higiênico-sanitárias apropriadas e bom estado de conservação ?</label>
+  <select id="higienizacaoInstalacoes" name="higienizacaoInstalacoes">
+    <option value="null"> </option>
+    <option value="simHigienizacaoInstalacoes">Sim</option>
+    <option value="naoHigienizacaoInstalacoes">Não</option>
+    <option value="nao-se-aplicaHigienizacaoInstalacoes">Não se aplica</option>
+  </select>
+
+  <label for="caixasGordura">As caixas de gordura são limpas periodicamente ?</label>
+  <select id="caixasGordura" name="caixasGordura">
+    <option value="null"> </option>
+    <option value="simCaixasGordura">Sim</option>
+    <option value="naoCaixasGordura">Não</option>
+    <option value="nao-se-aplicaCaixasGordura">Não se aplica</option>
+  </select>
+
+  <label for="saneantes">Os produtos saneantes estão adequados quanto a sua identificação, armazenamento e a prevenção da contaminação do alimento ?</label>
+  <select id="saneantes" name="saneantes">
+    <option value="null"> </option>
+    <option value="simSaneantes">Sim</option>
+    <option value="naoSaneantes">Não</option>
+    <option value="nao-se-aplicaSaneantes">Não se aplica</option>
+  </select>
+
+  <label for="higienizacao">Os utensílios e equipamentos utilizados na higienização são próprios para a atividade e estão conservados, limpos e disponíveis em número suficiente e guardados em local reservado para essa finalidade sendo distintos daqueles usados para higienização das partes dos equipamentos e utensílios que entram em contato com o alimento?</label>
+  <select id="higienizacao" name="higienizacao">
+    <option value="null"> </option>
+    <option value="simHigienizacao">Sim</option>
+    <option value="naoHigienizacao">Não</option>
+    <option value="nao-se-aplicaHigienizacao">Não se aplica</option>
+  </select>
+
+  <label for="higienizadores">Os funcionários responsáveis pela atividade de higienização das instalações sanitárias utilizam uniformes apropriados e diferenciados daqueles utilizados na manipulação de alimentos?</label>
+  <select id="higienizadores" name="higienizadores">
+    <option value="null"> </option>
+    <option value="simHigienizadores">Sim</option>
+    <option value="naoHigienizadores">Não</option>
+    <option value="nao-se-aplicaHigienizadores">Não se aplica</option>
+  </select>
+
+  <label for="procedimentos">Os procedimentos e a periodicidade da higienização estão estabelecidos em Procedimentos Operacionais Padronizados, descrevendo o método de higienização e/ou desinfecção, os produtos registrados na ANVISA, a frequência de realização, os ingredientes ativos e a concentração das soluções, as temperaturas e o tempo de contato?</label>
+  <select id="procedimentos" name="procedimentos">
+    <option value="null"> </option>
+    <option value="simProcedimentos">Sim</option>
+    <option value="naoProcedimentos">Não</option>
+    <option value="nao-se-aplicaProcedimentos">Não se aplica</option>
+  </select>
+
+  <h3>SUPORTE OPERACIONAL</h3>
+
+  <h3>Abastecimento de Água</h3>
+
+  <label for="abastecimento">A água utilizada para o consumo direto ou no preparo de ambientes é proveniente de:</label>
+  <select id="abastecimento" name="abastecimento">
+    <option value="null"> </option>
+    <option value="abastecimentoPublico">Abastecimento Público</option>
+
+    <option value="poçoMinasOutrasFontesComOutorga">Poço, Minas ou Outras Fontes
+      com Outorga, tratada e laudo de qualidade</option>
+
+    <option value="poçoMinasOutrasFontesSomOutorga"> Poço, Minas ou Outras Fontes sem outorga </option>
+
+    <option value="aguaTransportadaComLaudo"> Água Transportada Com Laudo </option>
+
+    <option value="aguaTransportadaSemLaudo"> Água Transportada Sem Laudo</option>
+    <option value="Nao-se-aplicaAbastecimento"> Não se aplica </option>
+  </select>
+
+  <label for="reservatorio">Conta com reservatório de água potável tampado e de fácil higienização, cuja superfície interna é revestida de materiais que não comprometem a qualidade da água, conforme legislação específica devendo ser lisa, resistente, impermeável, livre de rachaduras, vazamentos, infiltrações, descascamentos dentre outros defeitos e em adequado estado de higiene e conservação?</label>
+  <select id="reservatorio" name="reservatorio">
+    <option value="null"> </option>
+    <option value="simReservatorioHigienizacaoValida">Reservatório com Higienização valida</option>
+    <option value="simReservatorioHigienizacaoNaoValida">Reservatório sem Higienização valida</option>
+    <option value="naoReservatorio">Não</option>
+    <option value="nao-se-aplicaReservatorio">Não se aplica</option>
+  </select>
+
+  <label for="gelo">O gelo para utilização em alimentos é fabricado com água potável, de acordo com o padrão de identidade e qualidade vigente, está protegido contra contaminação e é manipulado em condições higiênico-sanitárias adequadas ?</label>
+  <select id="gelo" name="gelo">
+    <option value="null"> </option>
+    <option value="simGelo">Sim</option>
+    <option value="naoGelo">Não</option>
+    <option value="nao-se-aplicaGelo">Não se aplica</option>
+  </select>
+
+  <label for="vapor">O vapor utilizado em contato direto com alimentos, ou aplicado sobre superfícies que entram em contato com alimentos, é produzido com água potável e evita riscos de contaminação?</label>
+  <select id="vapor" name="vapor">
+    <option value="null"> </option>
+    <option value="simVapor">Sim</option>
+    <option value="naoVapor">Não</option>
+    <option value="nao-se-aplicaVapor">Não se aplica</option>
+  </select>
+
+  <h3>Esgotamento Sanitário</h3>
+
+  <label for="esgotamento">Qual a forma de esgotamento sanitário?</label>
+  <select id="esgotamento" name="esgotamento">
+    <option value="null"> </option>
+    <option value="esgotamentoRedePublica">Conectado à rede pública de coleta</option>
+    <option value="esgotamentoAlternativoTratado">Sistema Alternativo Tratado</option>
+    <option value="esgotamentoAlternativoNaoTratado">Sistema Alternativo Não Tratado</option>
+    <option value="nao-se-aplicaEsgotamento">Não se aplica</option>
+  </select>
+
+  <label for="despejos">Os despejos das pias da área de produção passam por uma caixa de gordura, com dimensões compatíveis ao volume de gordura, instalada fora da área de manipulação e armazenamento sendo limpa periodicamente e se apresentando em adequado estado de conservação e funcionamento? </label>
+  <select id="despejos" name="despejos">
+    <option value="null"> </option>
+    <option value="simDespejos">Sim</option>
+    <option value="naoDespejos">Não</option>
+    <option value="nao-se-aplicaDespejos">Não se aplica</option>
+  </select>
+
+  <h3>Materiais recicláveis e resíduos sólidos</h3>
+
+  <label for="materiaisReciclaveis">Materiais recicláveis e resíduos sólidos, considerados lixo, são separados e removidos, quantas vezes necessárias, para um local exclusivo, fechado e isolado da área de preparação e armazenamento de alimentos, em adequadas condições de higiene, em recipientes identificados e íntegros, revestido de material de fácil limpeza e protegido contra intempéries, animais, vetores e pragas urbanas ? </label>
+  <select id="materiaisReciclaveis" name="materiaisReciclaveis">
+    <option value="null"> </option>
+    <option value="simMateriaisReciclaveis">Sim</option>
+    <option value="naoMateriaisreciclaveis">Não</option>
+    <option value="nao-se-aplicaMateriaisRecicláveis">Não se aplica</option>
+  </select>
+
+  <label for="lixoProducao ">Nas áreas de produção de alimentos, o lixo é depositado em recipientes com tampas acionadas por pedal, sem contato manual? </label>
+  <select id="lixoProducao" name="lixoProducao">
+    <option value="null"> </option>
+    <option value="simLixoProducao">Sim</option>
+    <option value="naoLixoProducao">Não</option>
+    <option value="nao-se-aplicaLixoProducao">Não se aplica</option>
+  </select>
+
+  <label for="lixoProducaoSaida"> O lixo sai da cozinha: </label>
+  <select id="lixoProducaoSaida" name="lixoProducaoSaida">
+    <option value="null"> </option>
+    <option value="simLixoProducaoSaidaCozinha">Por local diferente de onde entram as matérias primas </option>
+    <option value="igualLixoProducaoCozinha"> Por local igual ao de entrada das matérias primas, porém em horários distintos.</option>
+
+    <option value="naoLixoProducaoCozinha">Nenhuma das anteriores</option>
+    <option value="nao-se-aplicaLixoProducaoCozinha">Não se aplica</option>
+  </select>
+
+  <h3>Abastecimento de gás</h3>
+
+  <label for="abastecimentoGas"> O abastecimento de gás: </label>
+  <select id="abastecimentoGas" name="abastecimentoGas">
+    <option value="null"> </option>
+    <option value="simAbastecimentoGasBotijao">Botijões de gás liquefeito em local adequado </option>
+    <option value="naoAbastecimentoGasBotijao"> Botijões de gás liquefeito em área interna</option>
+    <option value="simAbastecimentoGasEncanado"> Gás encanado por empresa especializada</option>
+
+    <option value="nao-se-aplicaAbastecimentoGas">Não se aplica</option>
+  </select>
+
+  <h3>Controle integrado de vetores e pragas urbanas</h3>
+
+  <label for="controleIntegrado"> Estão implantados procedimentos de Boas Práticas de modo a prevenir ou minimizar a presença de vetores e pragas urbanas, tais como insetos, roedores, aves e outros? </label>
+  <select id="controleIntegrado" name="controleIntegrado">
+    <option value="null"> </option>
+    <option value="simControleIntegrado"> Sim </option>
+    <option value="naoControleIntegrado"> Não</option>
+    <option value="nao-se-aplicaControleIntegrado">Não se aplica</option>
+  </select>
+
+  <label for="controleProdutos"> A aplicação de produtos desinfestantes é realizada quando as medidas de prevenção adotadas não são eficazes? </label>
+  <select id="controleProdutos" name="controleProdutos">
+    <option value="null"> </option>
+    <option value="simControleProdutos"> Sim </option>
+    <option value="naoControleProdutos"> Não</option>
+    <option value="nao-se-aplicaControleProdutos">Não se aplica</option>
+  </select>
+
+  <h3>QUALIDADE SANITÁRIA DAS EDIFICAÇÕES E DAS INSTALAÇÕES</h3>
+
+  <h3>Localização</h3>
+
+  <label for="areaInterna"> A área interna está livre de objetos em desuso ou estranhos ao ambiente e não há a presença de animais domésticos? . </label>
+  <select id="areaInterna" name="areaInterna">
+    <option value="null"> </option>
+    <option value="simAreaInterna"> Sim </option>
+    <option value="naoAreaInterna"> Não</option>
+    <option value="nao-se-aplicaAreaInterna">Não se aplica</option>
+  </select>
+
+  <label for="areaExterna"> A área externa está livre de focos de insalubridade, tais como lixo, objetos em desuso, animais, poeira, água estagnada, e de vetores e pragas urbanas? . </label>
+  <select id="areaExterna" name="areaExterna">
+    <option value="null"> </option>
+    <option value="simAreaExterna"> Sim </option>
+    <option value="naoAreaExterna"> Não</option>
+    <option value="nao-se-aplicaAreaExterna">Não se aplica</option>
+  </select>
+
+  <label for="acessoControlado">O acesso ao estabelecimento é controlado, direto e independente, não comum à habitação e outros usos? . </label>
+  <select id="acessoControlado" name="acessoControlado">
+    <option value="null"> </option>
+    <option value="simAcessoControlado"> Sim </option>
+    <option value="naoAcessoControlado"> Não</option>
+    <option value="nao-se-aplicaAcessoControlado">Não se aplica</option>
+  </select>
+
+  <h3>Instalações</h3>
+
+  <label for="edificacao">A edificação e as instalações foram projetadas de forma a possibilitar um fluxo ordenado e sem cruzamentos em todas as etapas da preparação de alimentos e a facilitar as operações de manutenção, limpeza e, quando for o caso, desinfecção, sendo que o dimensionamento da edificação e das instalações é compatível com todas as operações? </label>
+  <select id="edificacao" name="edificacao">
+    <option value="null"> </option>
+    <option value="simAcessoControlado"> Sim </option>
+    <option value="naoAcessoControlado"> Não</option>
+    <option value="nao-se-aplicaAcessoControlado">Não se aplica</option>
+  </select>
+
+  <label for="etapas">Em todas as atepas do processo produtivo: </label>
+  <select id="etapas" name="etapas">
+    <option value="null"> </option>
+    <option value="etapasMeiosFisicos"> São separadas por meios físicos </option>
+    <option value="etapasMedidasEfetivas"> São separadas por medidas efetivas</option>
+    <option value="etapasPrepreparo">Não há áreas separadas para as várias atividades, porém existem locais específicos para o pré preparo e o preparo</option>
+    <option value="etapasSemSeparacao"> A área física não permite a separação. É realizado o pré-preparo, a higienização total de móveis e equipamentos e posteriormente realizado a preparação final e em horários distintos.</option>
+    <option value="etapasNao"> Não são separadas </option>
+    <option value="nao-se-aplicaEtapas">Não se aplica</option>
+  </select>
+
+  <label for="retornoUtensilios">O retorno de utensílios sujos evita o risco de contaminação aos utensílios limpos? </label>
+  <select id="retornoUtensilios" name="retornoUtensilios">
+    <option value="null"> </option>
+    <option value="simRetornoUtensilios"> Sim </option>
+    <option value="naoRetornoUtensilios"> Não</option>
+    <option value="nao-se-aplicaRetornoUtensilios">Não se aplica</option>
+  </select>
+
+  <label for="reformas">Reformas são executadas fora do horário de manipulação dos alimentos? </label>
+  <select id="reformas" name="reformas">
+    <option value="null"> </option>
+    <option value="simReformas"> Sim </option>
+    <option value="naoReformas"> Não</option>
+    <option value="nao-se-aplicaReformas">Não se aplica</option>
+  </select>
+
+  <label for="filtrosClimatizacao">Os equipamentos e os filtros para climatização estão conservados e a limpeza dos componentes do sistema de climatização, a troca de filtros, a manutenção programada e periódica destes equipamentos são realizadas conforme legislação específica? </label>
+  <select id="filtrosClimatizacao" name="filtrosClimatizacao">
+    <option value="null"> </option>
+    <option value="simFiltrosClimatizacao"> Sim </option>
+    <option value="naoFiltrosClimatizacao"> Não</option>
+    <option value="nao-se-aplicaFiltrosClimatizacao">Não se aplica</option>
+  </select>
+
+  <label for="aguaCorrente">As instalações estão abastecidas de água corrente, dispõe de conexões com rede de esgoto e os ralos presentes são escamoteáveis e as grelhas possuem dispositivo que permitem seu fechamento ? </label>
+  <select id="aguaCorrente" name="aguaCorrente">
+    <option value="null"> </option>
+    <option value="simAguaCorrente"> Sim </option>
+    <option value="naoAguaCorrente"> Não</option>
+    <option value="nao-se-aplicaAguaCorrente">Não se aplica</option>
+  </select>
+
+  <h3>Equipamentos, utensílios e móveis</h3>
+
+  <label for="dimensionamentoEquipamentos">O dimensionamento dos equipamentos, utensílios e mobiliário tem relação direta com o volume de produção, os tipos de produtos ou o padrão de cardápio e o sistema de distribuição e venda? </label>
+  <select id="dimensionamentoEquipamentos" name="dimensionamentoEquipamentos">
+    <option value="null"> </option>
+    <option value="simDimensionamentoEquipamentos"> Sim </option>
+    <option value="naoDimensionamentoEquipamentos"> Não</option>
+    <option value="nao-se-aplicaDimensionamentoEquipamentos">Não se aplica</option>
+  </select>
+  <label for="materiaisLimpeza">A higienização de material de limpeza, tais como baldes, vassouras, pano de chão, entre outros, ocorre em local exclusivo fora da área de preparo de alimentos? </label>
+  <select id="materiaisLimpeza" name="materiaisLimpeza">
+    <option value="null"> </option>
+    <option value="simMateriaisLimpeza"> Sim </option>
+    <option value="naoMateriaisLimpeza"> Não</option>
+    <option value="nao-se-aplicaMateriaisLimpeza">Não se aplica</option>
+  </select>
+
+  <label for="equipamentoUtensilio">Os equipamentos, utensílios e móveis que entram em contato com alimentos são de fácil higienização e não transmitem substâncias tóxicas, odores ou sabores ? </label>
+  <select id="equipamentoUtensilio" name="equipamentoUtensilio">
+    <option value="null"> </option>
+    <option value="simEquipamentoUtensilio"> Sim </option>
+    <option value="naoEquipamentoUtensilio"> Não</option>
+    <option value="nao-se-aplicaEquipamentoUtensilio">Não se aplica</option>
+  </select>
+
+  <label for="equipamentoSemProtecao">Os equipamentos estão adequados e não estão em funcionamento equipamentos sem a proteção das partes de maior risco de acidentes, tais como motor, prensa, peça cortante, sucção, correia e outros ? </label>
+  <select id="equipamentoSemProtecao" name="equipamentoSemProtecao">
+    <option value="null"> </option>
+    <option value="simEquipamentoSemProtecao"> Sim </option>
+    <option value="naoEquipamentoSemProtecao"> Não</option>
+    <option value="nao-se-aplicaEquipamentoSemProtecao">Não se aplica</option>
+  </select>
+
+  <h3>Piso</h3>
+
+  <label for="piso">O piso é constituído de material liso, antiderrapante, resistente, impermeável, lavável. Se apresentam íntegros, conservados, livres de rachaduras, trincas, vazamentos, infiltrações, bolores, descascamentos, dentre outros e não transmitem contaminantes aos alimentos. Tem inclinação em direção aos ralos, não permitindo que a água fique estagnada. Em áreas que permitem a existência de ralos, esses são escamoteáveis dotados de dispositivos que permitam seu fechamento, evitando a entrada de insetos e roedores? </label>
+  <select id="piso" name="piso">
+    <option value="null"> </option>
+    <option value="simPiso"> Sim </option>
+    <option value="naoPiso"> Não</option>
+    <option value="nao-se-aplicaPiso">Não se aplica</option>
+  </select>
+
+  <h3>Paredes e Tetos</h3>
+
+  <label for="paredesTetos">As paredes e divisórias são sólidas, com acabamento liso e impermeável, não apresentam divisórias ocas, com vazios internos, ou construídas de material poroso, tal como o compensado.
+    Se apresentam íntegros, conservados, livres de rachaduras, trincas, vazamentos, infiltrações, bolores, descascamentos, dentre outros e não transmitem contaminantes aos alimentos? </label>
+  <select id="paredesTetos" name="ParedesTetos">
+    <option value="null"> </option>
+    <option value="simParedesTetos"> Sim </option>
+    <option value="naoParedesTetos"> Não</option>
+    <option value="nao-se-aplicaParedestetos">Não se aplica</option>
+  </select>
+
+  // <label for="tetos"> Tetos e forros estão adequados enão transmitem contaminantes aos alimentos. Os acabamentos de tetos e forros são lisos, de material não inflamável e impermeável. Se apresentam íntegros, conservados, livres de rachaduras, trincas, vazamentos, infiltrações, bolores, descascamentos, dentre outros? </label>
+  <select id="tetos" name="tetos">
+    <option value="null"> </option>
+    <option value="simTetos"> Sim </option>
+    <option value="naoTetos"> Não</option>
+    <option value="nao-se-aplicaTetos">Não se aplica</option>
+  </select>
+
+  <h3>Portas e Janelas</h3>
+
+  <label for="portasJanelas">As portas e janelas estão ajustadas aos batentes e de material de fácil limpeza? </label>
+
+<select id="portasJanelas" name="portasJanelas">
+    <option value="null"> </option>
+    <option value="simPortasJanelas"> Sim </option>
+    <option value="naoPortasJanelas"> Não</option>
+    <option value="nao-se-aplicaPortasJanelas">Não se aplica</option>
+  </select>
+
+<label for="portasJanelasMilimetricas">As portas de entrada para as áreas de armazenamento e manipulação de alimentos possuem tela milimétrica?</label>
+
+<select id="portasJanelasMilimetricas" name="portasJanelasMilimetricas">
+    <option value="null"> </option>
+    <option value="simPortasJanelasMilimetricas"> Sim </option>
+    <option value="naoPortasJanelasMilimetricas"> Não</option>
+    <option value="nao-se-aplicaPortasJanelasMilimetricas">Não se aplica</option>
+  </select>
+
+
+<label for="portasJanelasFechamentoAutomatico">As portas possuem mecanismo de fechamento automático e proteção, na parte inferior, contra insetos e roedores ? 
+</label>
+
+<select id="portasJanelasFechamentoAutomatico" name="portasJanelasFechamentoAutomatico">
+    <option value="null"> </option>
+    <option value="simPortasJanelasFechamentoAutomatico"> Sim </option>
+    <option value="naoPortasJanelasFechamentoAutomatico"> Não</option>
+    <option value="nao-se-aplicaPortasJanelasFechamentoAutomatico">Não se aplica</option>
+  </select>
+
+<label for="portasJanelasAberturas">As janelas, aberturas externas, incluindo o sistema de exaustão possuem estrutura com telas milimétricas, para impedir o acesso de vetores e pragas urbanas, sendo removíveis para facilitar a limpeza periódica? </label>
+  
+<select id="portasJanelasAberturas" name="portasJanelasAberturas">
+    <option value="null"> </option>
+    <option value="simPortasJanelasAberturas"> Sim </option>
+    <option value="naoPortasJanelasAberturas"> Não</option>
+    <option value="nao-se-aplicaPortasJanelasAberturas">Não se aplica</option>
+  </select>
+
+<label for="portasJanelasProtecao">Não permitem que raios solares incidam diretamente sobre os funcionários, alimentos ou equipamentos mais sensíveis ao calor? </label>
+  
+<select id="portasJanelasProtecao" name="portasJanelasProtecao">
+    <option value="null"> </option>
+    <option value="simPortasJanelasProtecao"> Sim </option>
+    <option value="naoPortasJanelasProtecao"> Não</option>
+    <option value="nao-se-aplicaPortasJanelasProtecao">Não se aplica</option>
+  </select>
+
+
+  <h3>Iluminação</h3>
+
+  <label for="iluminacao">A iluminação é uniforme, sem ofuscamento e não altera as características sensoriais dos alimentos? </label>
+
+  <select id="iluminacao" name="iluminacao">
+    <option value="null"> </option>
+    <option value="simUniforme"> As lâmpadas e luminárias estão protegidas contra quedas acidentais ou explosão. </option>
+    <option value="simLed"> As lâmpadas são de LED sendo mais seguras contra quedas e explosões. </option>
+    <option value="naoUniforme"> Não estão adequadas </option>
+
+    <option value="nao-se-aplicaIluminacao">Não se aplica</option>
+  </select>
+
+  <label for="instalacaoEletrica">As instalações elétricas são embutidas e, quando externas, estão protegidas por tubulações presas e distantes das paredes e teto, para permitir a higienização e manutenção do ambiente? </label>
+
+  <select id="instalacaoEletrica" name="instalacaoEletrica">
+    <option value="null"> </option>
+    <option value="simInstalacaoEletrica"> Sim </option>
+    <option value="naoInstalacaoEletrica"> Não </option>
+    <option value="nao-se-aplicaInstalacaoEletrica">Não se aplica</option>
+  </select>
+
+  <h3>Ventilação</h3>
+
+  <label for="ventilacao">O sistema de ventilação garante o conforto térmico, a renovação do ar e a manutenção do ambiente livre de fungos, gases, fumaça, gordura, pós, partículas em suspensão e condensação de vapores, dentre outros que possam comprometer a qualidade higiênico-sanitária do alimento? </label>
+
+  <select id="ventilacao" name="ventilacao">
+    <option value="null"> </option>
+    <option value="simVentilacao"> Sim </option>
+    <option value="naoVentilacao"> Não </option>
+    <option value="nao-se-aplicaVentilacao">Não se aplica</option>
+  </select>
+
+  <label for="fluxoAr">Os equipamentos e os filtros para a climatização estão conservados e periodicamente sofrem manutenção e higienização e são registradas e realizadas conforme legislação específica. O fluxo de ar está direcionado da área limpa para a suja e não incide sobre os alimentos.? </label>
+
+  <select id="fluxoAr" name="fluxoAr">
+    <option value="null"> </option>
+    <option value="simFluxoAr"> Sim </option>
+    <option value="naoFluxoAr"> Não </option>
+    <option value="nao-se-aplicaFluxoAr">Não se aplica</option>
+  </select>
+
+  <label for="aspersao"> A utilização de ventiladores e climatizadores com aspersão de neblina está adequada, não incindindo sobre os alimentos, ou nas áreas de manipulação e armazenamento? </label>
+
+  <select id="aspersao" name="aspersao">
+    <option value="null"> </option>
+    <option value="simAspersao"> Sim </option>
+    <option value="naoaspersao"> Não </option>
+    <option value="nao-se-aplicaAspersao">Não se aplica</option>
+  </select>
+
+  <h3>Vestiários e Instalações Sanitárias</h3>
+
+  <label for="vestiariosComunicacao"> Os vestiários dos funcionários e suas instações sanitárias estão adequados e não se comunicam diretamente com a área de armazenamento, manipulação e de distribuição, e consumo de alimentos incluindo o refeitório? </label>
+
+  <select id="vestiariosComunicacao" name="vestiariosComunicacao">
+    <option value="null"> </option>
+    <option value="vestiariosComunicacao"> Sim </option>
+    <option value="vestiariosComunicacao"> Não </option>
+    <option value="nao-se-aplicavestiariosComunicacao">Não se aplica</option>
+  </select>
+
+  <label for="vestiariosSeparacao"> São separados por gênero e as portas externas são dotadas de fechamento automático? </label>
+
+  <select id="vestiariosSeparacao" name="vestiariosSeparacao">
+    <option value="null"> </option>
+    <option value="vestiariosSeparacao"> Sim </option>
+    <option value="vestiariosSeparacao"> Não </option>
+    <option value="nao-se-aplicavestiariosSeparacao">Não se aplica</option>
+  </select>
+
+  <!-- CONCATENAÇÃO VESTIARIO -->
+
+  <label for="vestiarios">Os vestiarios possuem armários individuais?</label>
+  <select id="vestiarios" name="vestiarios">
+    <option value="null"> </option>
+    <option value="simVestiarios">Sim</option>
+    <option value="naoVestiarios">Não</option>
+    <option value="nao-se-aplicaVestiarios">Não se aplica</option>
+  </select>
+
+  <label for="chuveiros">Possuem chuveiros?</label>
+  <select id="chuveiros" name="chuveiros">
+    <option value="null"> </option>
+    <option value="simVestiarios">Sim</option>
+    <option value="naoVestiarios">Não</option>
+    <option value="nao-se-aplicaVestiarios">Não se aplica</option>
+  </select>
+
+  <label for="vasoSanitario">Possuem vaso sanitário com tampa e descarga?</label>
+  <select id="vasoSanitario" name="vasoSanitario">
+    <option value="null"> </option>
+    <option value="simVestiarios">Sim</option>
+    <option value="naoVestiarios">Não</option>
+    <option value="nao-se-aplicaVestiarios">Não se aplica</option>
+  </select>
+
+  <label for="lixeiraComTampa">Lixeira com tampa acionada por pedal?</label>
+  <select id="lixeiraComTampa" name="lixeiraComTampa">
+    <option value="null"> </option>
+    <option value="simVestiarios">Sim</option>
+    <option value="naoVestiarios">Não</option>
+    <option value="nao-se-aplicaVestiarios">Não se aplica</option>
+  </select>
+
+  <label for="saboneteLiquido">Sabonete líquido, neutro, inodoro e com ação antisseptica?</label>
+  <select id="saboneteLiquido" name="saboneteLiquido">
+    <option value="null"> </option>
+    <option value="simVestiarios">Sim</option>
+    <option value="naoVestiarios">Não</option>
+    <option value="nao-se-aplicaVestiarios">Não se aplica</option>
+  </select>
+
+  <label for="papelToalha">Possuem papel toalha descartável e não reciclável?</label>
+  <select id="papelToalha" name="papelToalha">
+    <option value="null"> </option>
+    <option value="simVestiarios">Sim</option>
+    <option value="naoVestiarios">Não</option>
+    <option value="nao-se-aplicaVestiarios">Não se aplica</option>
+  </select>
+
+  <label for="coletorPapel">Possuem coletor de papel sem contato manual?</label>
+  <select id="coletorPapel" name="coletorPapel">
+    <option value="null"> </option>
+    <option value="simVestiarios">Sim</option>
+    <option value="naoVestiarios">Não</option>
+    <option value="nao-se-aplicaVestiarios">Não se aplica</option>
+  </select>
+
+  <!-- CONCATENAÇÃO VESTIARIOS -->
+
+  <label for="vestiariosOrganizacao">Os vestiarios se apresentam organizados e em adequado estado de conservação?</label>
+  <select id="vestiariosOrganizacao" name="vestiariosOrganizacao">
+    <option value="null"> </option>
+    <option value="simVestiariosOrganizacao">Sim</option>
+    <option value="naoVestiariosOrganizacao">Não</option>
+    <option value="nao-se-aplicaVestiariosOrganizacao">Não se aplica</option>
+  </select>
+
+  <h3>Instalações Sanitárias Clientes</h3>
+
+  <label for="sanitariosSeparacaoCliente"> São separados por gênero e as portas externas são dotadas de fechamento automático? </label>
+
+  <select id="sanitariosSeparacaoCliente" name="sanitariosSeparacaoCliente">
+    <option value="null"> </option>
+    <option value="simSanitariosSeparacaoCliente"> Sim </option>
+    <option value="naoSanitariosSeparacaoCliente"> Não </option>
+    <option value="nao-se-aplicaSanitariosSeparacaoCliente">Não se aplica</option>
+  </select>
+  <label for="sanitariosComunicacaoCliente">Estão adequados não possuindo comunicação com as áreas de produção e armazenamento de alimentos? </label>
+
+  <select id="sanitariosComunicacaoCliente" name="sanitariosComunicacaoCliente">
+    <option value=""> </option>
+    <option value="null"> </option>
+    <option value="simSanitariosComunicacaoCliente"> Sim </option>
+    <option value="NaoSanitariosComunicacaoCliente"> Não </option>
+    <option value="nao-se-aplicaSanitariosComunicacaoCliente">Não se aplica</option>
+  </select>
+
+  <label for="vasoSanitarioClientes">Possuem vaso sanitário com tampa e descarga?</label>
+  <select id="vasoSanitarioClientes" name="vasoSanitarioClientes">
+    <option value="null"> </option>
+    <option value="simSanitariosClientes">Sim</option>
+    <option value="naoSanitariosClientes">Não</option>
+    <option value="nao-se-aplicaSanitariosClientes">Não se aplica</option>
+  </select>
+
+  <label for="lixeiraComTampaClientes">Lixeira com tampa acionada por pedal?</label>
+
+  <select id="lixeiraComTampaClientes" name="lixeiraComTampaClientes">
+    <option value="null"> </option>
+    <option value="simSanitariosClientes">Sim</option>
+    <option value="naoSanitariosClientes">Não</option>
+    <option value="nao-se-aplicaSanitariosClientes">Não se aplica</option>
+  </select>
+
+  <label for="saboneteLiquidoClientes">Sabonete líquido, neutro, inodoro e com ação antisseptica?</label>
+  <select id="saboneteLiquidoClientes" name="saboneteLiquidoClientes">
+    <option value="null"> </option>
+    <option value="simSanitariosClientes">Sim</option>
+    <option value="naoSanitariosClientes">Não</option>
+    <option value="nao-se-aplicaSanitariosClientes">Não se aplica</option>
+  </select>
+
+  <label for="papelToalhaClientes">Possuem papel toalha descartável e não reciclável?</label>
+  <select id="papelToalhaClientes" name="papelToalhaClientes">
+    <option value="null"> </option>
+    <option value="simSanitariosClientes">Sim</option>
+    <option value="naoSanitariosClientes">Não</option>
+    <option value="nao-se-aplicaSanitariosClientes">Não se aplica</option>
+  </select>
+
+  <label for="coletorPapelClientes">Possuem coletor de papel sem contato manual?</label>
+  <select id="coletorPapelClientes" name="coletorPapelClientes">
+    <option value="null"> </option>
+    <option value="simSanitariosClientes">Sim</option>
+    <option value="naoSanitariosClientes">Não</option>
+    <option value="nao-se-aplicaSanitariosClientes">Não se aplica</option>
+  </select>
+
+  <h3>Área de Distribuição/Consumo de alimentos/Refeitório</h3>
+
+  <label for="areaDistribuicao">O local possui área de Distribuição de Alimentos?</label>
+  <select id="areaDistribuicao" name="areaDistribuicao">
+    <option value="null"> </option>
+    <option value="simConsumacao">Sim</option>
+    <option value="naoConsumacao">Não</option>
+    <option value="nao-se-aplicaConsumacao">Não se aplica</option>
+  </select>
+
+  <label for="areaConsumo">Possui área de Consumação de alimentos para cliente?</label>
+
+  <select id="areaConsumo" name="areaConsumo">
+    <option value="null"> </option>
+    <option value="simConsumacao">Sim</option>
+    <option value="naoConsumacao">Não</option>
+    <option value="nao-se-aplicaConsumacao">Não se aplica</option>
+  </select>
+
+  <label for="arearefeitorio">O local possui destinada ao refeitório?</label>
+  <select id="areaRefeitorio" name="areaRefeitorio">
+    <option value="null"> </option>
+    <option value="simConsumacao">Sim</option>
+    <option value="naoConsumacao">Não</option>
+    <option value="nao-se-aplicaConsumacao">Não se aplica</option>
+  </select>
+
+  <label for="areaLavatorio">Proximo as áreas existentes há lavatório par a higienização das mãos dos consumidores?</label>
+  <select id="areaLavatorio" name="areaLavatorio">
+    <option value="null"> </option>
+    <option value="simLavatorio">Sim</option>
+    <option value="naoLavatorio">Não</option>
+    <option value="nao-se-aplicaLavatorio">Não se aplica</option>
+  </select>
+
+  <label for="refeicaoColaborador">A alimentação do colaborador é?</label>
+  <select id="refeicaoColaborador" name="refeicaoColaborador">
+    <option value="null"> </option>
+    <option value="simRefeicaoColaborador"> Fornecida pelo empregador</option>
+    <option value="naoRefeicaoColaborador">de responsabilidade própria</option>
+    <option value="nao-se-aplicaRefeicaoColaborador">Não se aplica</option>
+  </select>
+  <h3>Documentação Apresentada</h3>
+
+  <label for="doctoManual">Manual de Boas Prática</label>
+  <select id="doctoManual" name="doctoManual">
+    <option value="null"> </option>
+    <option value="simDoctoManual">Sim</option>
+    <option value="naoDoctoManual">Não</option>
+    <option value="nao-se-aplicaDoctoManual">Não se aplica</option>
+  </select>
+
+  <textarea id="dadosDoctoMbf" rows="5" cols="287"></textarea>
+
+  <label for="doctoPops">POP'S</label>
+  <select id="doctoPops" name="doctoPops">
+    <option value="null"> </option>
+    <option value="simDoctoPops">Sim</option>
+    <option value="naoDoctoPops">Não</option>
+    <option value="nao-se-aplicaDoctoPops">Não se aplica</option>
+  </select>
+  <textarea id="dadosDoctoPops" rows="5" cols="287"></textarea>
+
+  <label for="doctoPcmso">PCMSO</label>
+  <select id="doctoPcmso" name="doctoPcmso">
+    <option value="null"> </option>
+    <option value="simDoctoPcmso">Sim</option>
+    <option value="naoDoctoPcmso">Não</option>
+    <option value="nao-se-aplicaDoctoPcmso">Não se aplica</option>
+  </select>
+  <textarea id="dadosDoctoPcmso" rows="5" cols="287"></textarea>
+
+  <label for="doctopGR">P G R </label>
+  <select id="doctoPgr" name="doctoPgr">
+    <option value="null"> </option>
+    <option value="simDoctoPgr">Sim</option>
+    <option value="naoDoctoPgr">Não</option>
+    <option value="nao-se-aplicaDoctoPgr">Não se aplica</option>
+  </select>
+
+  <textarea id="dadosDoctoPgr" rows="5" cols="287"></textarea>
+
+  <label for="doctoAso">ASO/Carteira de Saúde</label>
+  <select id="doctoAso" name="doctoAso">
+    <option value="null"> </option>
+    <option value="simDoctoAso">Sim</option>
+    <option value="naoDoctoAso">Não</option>
+    <option value="nao-se-aplicaDoctoAso">Não se aplica</option>
+  </select>
+
+  <textarea id="dadosDoctoAso" rows="5" cols="287"></textarea>
+
+  <label for="doctoManutencao">Comprovantes de Manutençao ( Preventiva e Corretiva</label>
+  <select id="doctoManutencao" name="doctoManutencao">
+    <option value="null"> </option>
+    <option value="simDoctoManutencao">Sim</option>
+    <option value="naoDoctoManutencao">Não</option>
+    <option value="nao-se-aplicaDoctoManutencao">Não se aplica</option>
+  </select>
+
+  <textarea id="dadosDoctoManutencao" rows="5" cols="287"></textarea>
+
+  <label for="doctoPlanilhas"> Planilhas de Controle de Temperatura de equipamentos, refrigeradores, recebimento e transporte</label>
+  <select id="doctoPlanilhas" name="doctoPlanilhas">
+    <option value="null"> </option>
+    <option value="simDoctoPlanilhas">Sim</option>
+    <option value="naoDoctoPlanilhas">Não</option>
+    <option value="nao-se-aplicaDoctoPlanilhas">Não se aplica</option>
+  </select>
+
+  <textarea id="dadosDoctoPlanilhas" rows="5" cols="287"></textarea>
+
+  <label for="doctoCalibracao">Certificado de calibração de Equipamentos: Termômetros e/ou Balanças</label>
+  <select id="doctoCalibracao" name="doctoCalibracao">
+    <option value="null"> </option>
+    <option value="simDoctoCalibracao">Sim</option>
+    <option value="naoDoctoCalibracao">Não</option>
+    <option value="nao-se-aplicaDoctoCalibracao">Não se aplica</option>
+  </select>
+
+  <textarea id="dadosDoctoCalibracao" rows="5" cols="287"></textarea>
+
+  <label for="doctoPotabilidade">Certificado de Potabilidade da Água</label>
+  <select id="doctoPotabilidade" name="doctoPotabilidade">
+    <option value="null"> </option>
+    <option value="simDoctoPotabilidade">Sim</option>
+    <option value="naoDoctoPotabilidade">Não</option>
+    <option value="nao-se-aplicaDoctoPotabilidade">Não se aplica</option>
+  </select>
+
+  <textarea id="dadosDoctoPotabilidade" rows="5" cols="287"></textarea>
+
+  <label for="doctoCaixadagua">Comprovante Higienização da Caixa D'água</label>
+  <select id="doctoCaixadagua" name="doctoCaixadagua">
+    <option value="null"> </option>
+    <option value="simDoctoCaixadagua">Sim</option>
+    <option value="naoDoctoCaixadagua">Não</option>
+    <option value="nao-se-aplicaDoctoCaixadagua">Não se aplica</option>
+  </select>
+
+  <textarea id="dadosDoctoCaixadagua" rows="5" cols="287"></textarea>
+
+  <label for="doctoPragas">Certificado de Execução de Controle de Pragas</label>
+  <select id="doctoPragas" name="doctoPragas">
+    <option value="null"> </option>
+    <option value="simDoctoPragas">Sim</option>
+    <option value="naoDoctoPragas">Não</option>
+    <option value="nao-se-aplicaDoctoPragas">Não se aplica</option>
+  </select>
+
+  <textarea id="dadosDoctoPragas" rows="5" cols="287"></textarea>
+
+  <label for="doctoResiduos">Retirada de Resíduos (Óleos, recicláveis, dentre outros)</label>
+  <select id="doctoResiduos" name="doctoResiduos">
+    <option value="null"> </option>
+    <option value="simDoctoResiduos">Sim</option>
+    <option value="naoDoctoResiduos">Não</option>
+    <option value="nao-se-aplicaDoctoResiduos">Não se aplica</option>
+  </select>
+
+  <textarea id="dadosDoctoResiduos" rows="5" cols="287"></textarea>
+
+  <label for="doctoClimatizacao">Certificado de Manutenção e Higienização de Equipamentos de Climatização</label>
+  <select id="doctoClimatizacao" name="doctoClimatizacao">
+    <option value="null"> </option>
+    <option value="simDoctoClimatizacao">Sim</option>
+    <option value="naoDoctoClimatizacao">Não</option>
+    <option value="nao-se-aplicaDoctoClimatizacao">Não se aplica</option>
+  </select>
+
+  <textarea id="dadosDoctoClimatizacao" rows="5" cols="287"></textarea>
+
+  <label for="doctoTreinamento">Curso de Boas Práticas/Treinamentos</label>
+  <select id="doctoTreinamento" name="doctoTreinamento">
+    <option value="null"> </option>
+    <option value="simDoctoTreinamento">Sim</option>
+    <option value="naoDoctoTreinamento">Não</option>
+    <option value="nao-se-aplicaDoctoTreinamento">Não se aplica</option>
+  </select>
+
+  <textarea id="dadosDoctoTreinamento" rows="5" cols="287"></textarea>
+
+  <div>
+    <button id="enviar">Gerar Relatório</button>
+  </div>
+
+  <div id="relatorio"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
